@@ -8,3 +8,8 @@ mcp-publisher.tar.gz
 Thumbs.db
 .idea/
 .vscode/
+
+# DNS-auth private key (never commit)
+key.pem
+*.pem
+key.hex
