@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.matinhub/insider-data",
+  "title": "MatinHub Insider Data",
+  "description": "Insider trades across 14 markets plus US SEC financials.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.matinhub.com/docs/mcp",
+  "repository": {
+    "url": "https://github.com/Konnabotti/matinhub-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.matinhub.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional API key (Bearer ik_...) for paid tools. OAuth sign-in is preferred and needs no header.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "matinhub": {
+      "type": "http",
+      "url": "https://api.matinhub.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ik_..."
+      }
+    }
+  }
+}

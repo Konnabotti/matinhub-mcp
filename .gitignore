@@ -1,0 +1,10 @@
+# Release tooling / local publisher binary
+mcp-publisher
+mcp-publisher.exe
+mcp-publisher.tar.gz
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
